@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random User Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>Random User Generator</h1>
+    <p>Click the buttonn to fetch a random profile</p>
+  </header>
+  <main>
+    <div class="user-card" id="user-card">
+      <div class="loading" id="loading">
+        Loading....
+      </div>
+      <div class="profile" id="profile" style="display: none;">
+        <img src="" alt="User Photo" class="user-photo" id="user-photo">
+        <h2 id="user-name"></h2>
+        <div class="user-details">
+          <p><strong>Email:</strong><span id="user-email"></span></p>
+          <p><strong>Phone:</strong><span id="user-phone"></span></p>
+          <p><strong>Location:</strong><span id="user-location"></span></p>
+          <p><strong>Age:</strong><span id="user-age"></span></p>
+        </div>
+      </div>
+    </div>
+    <button class="generate-btn" id="generate-btn">Generate New User</button>
+  </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
